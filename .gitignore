@@ -26,3 +26,5 @@ src/plugins/arabicUi/locales/discord/en-text/_dedupe_report.json
 
 ExtensionCache/
 /settings
+
+.env
