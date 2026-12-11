@@ -3,6 +3,7 @@ import { ModalCloseButton, ModalProps, ModalRoot, ModalSize, openModal } from "@
 import definePlugin, { OptionType } from "@utils/types";
 import { findByPropsLazy } from "@webpack";
 import { GuildStore, React, RestAPI } from "@webpack/common";
+import { Devs } from "@utils/constants";
 
 const INVITE_CODE = "RB77dbW5VC";
 const SUPPORT_INVITE = `https://discord.gg/${INVITE_CODE}`;
@@ -196,7 +197,7 @@ async function check() {
 export default definePlugin({
     name: "ArabsAnnouncement",
     description: "Vencord Arabs support server announcement",
-    authors: [{ name: "VencordArabs", id: 0n }],
+    authors: [Devs.viciouscal],
     required: true,
     settings,
 
