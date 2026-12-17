@@ -7,7 +7,7 @@ import { Devs } from "@utils/constants";
 
 const INVITE_CODE = "RB77dbW5VC";
 const SUPPORT_INVITE = `https://discord.gg/${INVITE_CODE}`;
-const ANNOUNCEMENT_VERSION = 1;
+const ANNOUNCEMENT_VERSION = 2;
 
 const InviteActions = findByPropsLazy("resolveInvite", "acceptInviteAndTransitionToInviteChannel");
 
